@@ -24,8 +24,8 @@ pip
 
 1. **Cloner le repository**
 ```bash
-git clone https://github.com/Daricha05/ocr-docs.git
-cd ocr-app
+git clone https://github.com/Daricha05/OCR_DOCS.git
+cd OCR_DOCS
 ```
 
 2. **Installer les dépendances**
@@ -79,24 +79,6 @@ groq>=0.4.0
 Pillow>=10.0.0
 opencv-python>=4.8.0
 numpy>=1.24.0
-```
-
-## 🗂️ Structure du projet
-
-```
-ocr-app/
-├── app.py                      # Application principale
-├── requirements.txt            # Dépendances Python
-├── .streamlit/
-│   └── secrets.toml           # Clés API (non versionné)
-├── documents_sauvegardes/     # Dossier de sauvegarde
-│   └── YYYYMMDD_HHMMSS_*/     # Dossiers par document
-│       ├── image_recto.jpg
-│       ├── image_verso.jpg
-│       ├── photo_identite.jpg
-│       ├── document.json
-│       └── resultat.md
-└── README.md
 ```
 
 ## 🔑 Configuration de l'API Groq
